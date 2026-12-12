@@ -1,0 +1,20 @@
+:root{--bg:#0f1a20;--card:#173444;--ink:#f2ede4;--dim:#a6bcc6;--gold:#f0b43c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#255b74 0%,#173444 45%,#0f1a20 100%) fixed;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{max-width:760px;margin:0 auto;padding:28px 20px 8px;display:flex;gap:14px;align-items:center}
+header img{border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+header h1{margin:0;font-size:28px;letter-spacing:-.01em}
+header p{margin:0;color:var(--dim)}
+nav.langs{max-width:760px;margin:0 auto;padding:0 20px;color:var(--dim);font-size:14px}
+main{max-width:760px;margin:0 auto;padding:8px 20px 40px}
+section{background:rgba(23,52,68,.72);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px 24px;margin:18px 0}
+h2{margin:0 0 4px;font-size:24px}
+h3{margin:22px 0 6px;font-size:18px;color:var(--gold)}
+.meta{color:var(--dim);font-size:14px;margin-top:0}
+a{color:#7fd3c7}
+a.mail{font-weight:700}
+details{border-top:1px solid rgba(255,255,255,.08);padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--dim);font-size:14px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.badges span{background:rgba(255,255,255,.08);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--dim)}
